@@ -1,0 +1,14 @@
+{
+    "name": "turtus",
+    "description": "Telegram Bot API tooling for Claude Code.",
+    "owner": {
+        "name": "turtus"
+    },
+    "plugins": [
+        {
+            "name": "telegram-bot",
+            "source": "./",
+            "description": "Telegram Bot API MCP server with a notifications skill."
+        }
+    ]
+}

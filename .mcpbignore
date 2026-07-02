@@ -1,0 +1,33 @@
+# Secrets — never bundle these
+.env
+.env.example
+
+# VCS / IDE
+.git/
+.idea/
+
+# Source & tests (only build/ is needed at runtime)
+src/
+skills/
+
+# Build artifacts not needed at runtime
+build/**/*.map
+build/**/*.d.ts
+
+# Dev tooling / config
+node_modules/.cache/
+jest.config.cjs
+jest.setup.cjs
+tsconfig.json
+yarn.lock
+.prettierrc
+.prettierignore
+.editorconfig
+.gitignore
+
+# Claude Code plugin files (not used by the Desktop bundle)
+.claude-plugin/
+.mcp.json
+
+# Don't nest a previous bundle inside a new one
+*.mcpb

@@ -1,0 +1,11 @@
+{
+    "name": "telegram-bot",
+    "displayName": "Telegram Bot",
+    "version": "1.0.0",
+    "description": "Send Telegram messages, photos and documents, and read recent updates via the Telegram Bot API. Bundles the telegram-notifications skill.",
+    "author": {
+        "name": "turtus"
+    },
+    "repository": "https://github.com/Turtus/telegram-bot-mcp/telegram-bot-mcp",
+    "keywords": ["telegram", "bot", "mcp", "notifications"]
+}

@@ -1,0 +1,18 @@
+root = true
+
+[*]
+indent_style = space
+indent_size = 4
+charset = utf-8
+trim_trailing_whitespace = true
+insert_final_newline = true
+max_line_length = 400
+
+[*.md]
+trim_trailing_whitespace = false
+
+# SQL files (standalone, not template literals)
+[*.sql]
+indent_style = space
+indent_size = 4
+max_line_length = 400

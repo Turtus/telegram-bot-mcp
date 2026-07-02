@@ -1,0 +1,45 @@
+{
+    "manifest_version": "0.3",
+    "name": "telegram-bot-mcp",
+    "display_name": "Telegram Bot",
+    "version": "1.0.0",
+    "description": "MCP server for the Telegram Bot API — send messages, photos and documents, and read recent updates.",
+    "author": {
+        "name": "ksu"
+    },
+    "server": {
+        "type": "node",
+        "entry_point": "build/index.js",
+        "mcp_config": {
+            "command": "node",
+            "args": ["${__dirname}/build/index.js"],
+            "env": {
+                "TELEGRAM_BOT_TOKEN": "${user_config.telegram_bot_token}"
+            }
+        }
+    },
+    "user_config": {
+        "telegram_bot_token": {
+            "type": "string",
+            "title": "Telegram Bot Token",
+            "description": "Bot token from @BotFather (https://t.me/botfather).",
+            "sensitive": true,
+            "required": true
+        }
+    },
+    "tools": [
+        { "name": "telegram_getMe", "description": "Get basic information about the bot (tests the auth token)." },
+        { "name": "telegram_sendMessage", "description": "Send a text message to a chat." },
+        { "name": "telegram_sendPhoto", "description": "Send a photo to a chat." },
+        { "name": "telegram_sendDocument", "description": "Send a document/file to a chat." },
+        { "name": "telegram_getChat", "description": "Get up-to-date information about a chat." },
+        { "name": "telegram_getUpdates", "description": "Fetch recent incoming updates delivered to the bot." }
+    ],
+    "keywords": ["telegram", "bot", "mcp"],
+    "compatibility": {
+        "platforms": ["darwin", "win32", "linux"],
+        "runtimes": {
+            "node": ">=18.0.0"
+        }
+    }
+}

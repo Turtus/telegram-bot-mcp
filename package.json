@@ -1,0 +1,40 @@
+{
+    "name": "@turtus/telegram-bot-mcp",
+    "version": "1.0.0",
+    "description": "MCP server for Telegram Bot API",
+    "main": "build/index.js",
+    "bin": {
+        "telegram-bot-mcp": "build/index.js"
+    },
+    "files": [
+        "build"
+    ],
+    "publishConfig": {
+        "access": "public"
+    },
+    "type": "module",
+    "scripts": {
+        "build": "tsc",
+        "start": "node build/index.js",
+        "test": "jest",
+        "bundle": "node scripts/bundle.mjs",
+        "prepublishOnly": "npm run build"
+    },
+    "dependencies": {
+        "@modelcontextprotocol/sdk": "^1.0.0",
+        "axios": "^1.6.0",
+        "express": "^5.2.1",
+        "zod": "^3.22.0"
+    },
+    "devDependencies": {
+        "@anthropic-ai/mcpb": "^2.1.2",
+        "@types/express": "^5.0.6",
+        "@types/jest": "^30.0.0",
+        "@types/node": "^20.0.0",
+        "dotenv": "^17.4.2",
+        "jest": "^30.4.2",
+        "prettier": "^3.9.4",
+        "ts-jest": "^29.4.11",
+        "typescript": "^5.0.0"
+    }
+}
