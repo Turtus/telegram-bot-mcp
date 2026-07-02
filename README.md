@@ -19,11 +19,11 @@ Claude Desktop bundles its own Node runtime and stores the token securely, so no
 For Claude Code, this repo doubles as a plugin marketplace that wires up the MCP server and ships the `telegram-notifications` skill:
 
 ```bash
-/plugin marketplace add https://github.com/Turtus/telegram-bot-mcp/telegram-bot-mcp.git
+/plugin marketplace add https://github.com/Turtus/telegram-bot-mcp.git
 /plugin install telegram-bot@turtus
 ```
 
-The plugin's server runs via `npx @turtus/telegram-bot-mcp`, so the package must be published to npm first (`npm publish` — the `prepublishOnly` hook builds it). Set `TELEGRAM_BOT_TOKEN` in your environment before starting Claude Code; the server reads it from there.
+The plugin's server runs via `npx @turtus/telegram-bot-mcp`, so the package must be published to npm first (`npm publish` — the `prepublishOnly` hook builds it). When you enable the plugin, Claude Code prompts for your bot token from [@BotFather](https://t.me/botfather) and stores it in your OS keychain (`userConfig` in `.claude-plugin/plugin.json`); it's injected into the server as `TELEGRAM_BOT_TOKEN`. No environment variable or `.env` needed.
 
 ## Tools
 

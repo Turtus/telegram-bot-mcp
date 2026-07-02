@@ -4,7 +4,7 @@
             "command": "npx",
             "args": ["-y", "@turtus/telegram-bot-mcp"],
             "env": {
-                "TELEGRAM_BOT_TOKEN": "${TELEGRAM_BOT_TOKEN}"
+                "TELEGRAM_BOT_TOKEN": "${user_config.telegram_bot_token}"
             }
         }
     }

@@ -7,5 +7,14 @@
         "name": "turtus"
     },
     "repository": "https://github.com/Turtus/telegram-bot-mcp/telegram-bot-mcp",
-    "keywords": ["telegram", "bot", "mcp", "notifications"]
+    "keywords": ["telegram", "bot", "mcp", "notifications"],
+    "userConfig": {
+        "telegram_bot_token": {
+            "type": "string",
+            "title": "Telegram Bot Token",
+            "description": "Bot token from @BotFather (https://t.me/botfather).",
+            "sensitive": true,
+            "required": true
+        }
+    }
 }
